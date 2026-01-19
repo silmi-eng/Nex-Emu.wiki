@@ -1,4 +1,4 @@
-#### 📦 Upload ROMs to the System
+#### 📦 Upload ROMs
 
 ```http
   POST /uploads/upload-rom
