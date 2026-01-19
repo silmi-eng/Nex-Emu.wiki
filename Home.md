@@ -8,7 +8,7 @@ This API is intended for clients that want to stream, control, or experiment wit
 
 ---
 
-## 🎮 What Is This Project?
+## What Is This Project?
 
 NES API is not a traditional emulator.
 
@@ -24,22 +24,7 @@ This makes the system ideal for short-lived sessions, testing environments, and 
 
 ---
 
-## 🧠 Core Concept
-
-The system is built around three main principles:
-
-- **Ephemeral ROMs**  
-  Games exist only for the duration of their session.
-
-- **Remote Execution**  
-  NES games are executed server-side, not on the client.
-
-- **API-Driven Control**  
-  All interactions happen through HTTP and WebSocket APIs.
-
----
-
-## 🏗️ Architecture Overview
+## Architecture Overview
 
 The platform is composed of two main layers:
 
@@ -57,40 +42,10 @@ Used for:
 
 ---
 
-## 🔄 High-Level Flow
-
-1. A client uploads a NES ROM using the REST API
-2. The system validates and temporarily stores the ROM
-3. The client connects via WebSocket
-4. The ROM execution is started remotely
-5. The game runs for the duration of the session
-6. Resources are released when the session ends
-
----
-
-## 🚀 Use Cases
-
-- Cloud-based NES gameplay
-- Temporary emulation sessions
-- Game testing environments
-- Educational and experimental projects
-- Backend-driven game platforms
-
----
-
-## 📚 Documentation Sections
+## Documentation Sections
 
 - **ROM Upload** – How to upload games to the system  
 - **WebSocket API** – How to connect and control execution  
 - **ROM Lifecycle** – How games are executed and cleaned up  
 - **Client Examples** – Integration examples
-
----
-
-## ⚠️ Important Notes
-
-- ROMs are not stored permanently
-- Sessions are time-limited
-- The system is designed for controlled execution environments
-
 ---
