@@ -1,4 +1,4 @@
-#### Upload ROMs
+## Upload ROMs
 
 ```http
   POST /uploads/upload-rom
@@ -9,7 +9,7 @@
 | `name` | `string` | yes | Game name or unique identifier |
 | `payload` | `number[]` | yes  | ROM buffer converted to a byte array (Uint8Array)  |
 
-#### Results
+## Results
 
 Success 200
 
@@ -32,8 +32,8 @@ Errors 400
         "error": "[FILE SYSTEM] ERROR WRITING -> Name has to be string"
     }
 
-#### Tips
-#### How to generate the ROM payload
+## Tips
+How to generate the ROM payload
 
 ```bash
 const rom = await fetch("/roms/zelda-II.nes").then(r => r.blob());
