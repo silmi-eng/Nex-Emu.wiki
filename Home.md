@@ -42,8 +42,8 @@ Used for:
 
 ## Documentation
 
-- [**ROM Upload**](https://www.github.com/octokatherine) – How to upload games to the system  
-- [**WebSocket API**](https://www.github.com/octokatherine) – How to connect and control execution  
+- [**ROM Upload**](https://github.com/silmi-eng/Nex-Emu/wiki/Upload-ROMs) – How to upload games to the system  
+- [**WebSocket API**](https://github.com/silmi-eng/Nex-Emu/wiki/WebSocket-API) – How to connect and control execution  
 - [**Client Examples**](https://www.github.com/octokatherine) – Integration examples
 
 ---
