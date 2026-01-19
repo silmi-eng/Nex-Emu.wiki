@@ -42,7 +42,7 @@ Used for:
 
 ---
 
-## Documentation Sections
+## Documentation
 
 - **ROM Upload** – How to upload games to the system  
 - **WebSocket API** – How to connect and control execution  
