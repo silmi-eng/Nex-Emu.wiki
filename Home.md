@@ -42,8 +42,8 @@ Used for:
 
 ## Documentation
 
-- **ROM Upload** – How to upload games to the system  
-- **WebSocket API** – How to connect and control execution  
-- **ROM Lifecycle** – How games are executed and cleaned up  
-- **Client Examples** – Integration examples
+- [**ROM Upload**](https://www.github.com/octokatherine) – How to upload games to the system  
+- [**WebSocket API**](https://www.github.com/octokatherine) – How to connect and control execution  
+- [**Client Examples**](https://www.github.com/octokatherine) – Integration examples
+
 ---
