@@ -32,8 +32,7 @@ Errors 400
         "error": "[FILE SYSTEM] ERROR WRITING -> Name has to be string"
     }
 
-## Tips
-How to generate the ROM payload
+## How to generate the ROM payload
 
 ```bash
 const rom = await fetch("/roms/zelda-II.nes").then(r => r.blob());
