@@ -1,5 +1,3 @@
-# NES API
-
 NES API is a cloud-based system designed to upload, manage, and execute NES games remotely.
 
 The platform allows NES ROMs to be introduced into the system temporarily, executed on demand, and discarded after their lifecycle ends.
