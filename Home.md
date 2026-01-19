@@ -1,1 +1,1 @@
-Welcome to the Nex-Emu wiki!
+# Nes API
